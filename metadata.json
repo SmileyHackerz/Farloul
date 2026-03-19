@@ -1,0 +1,5 @@
+{
+  "name": "Farloul",
+  "description": "Une application de productivité et de discipline pour transformer vos efforts quotidiens en succès durable.",
+  "requestFramePermissions": ["notifications"]
+}
